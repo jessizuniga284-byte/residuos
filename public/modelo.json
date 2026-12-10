@@ -1,1 +1,1 @@
-{"classes": ["cardboard", "glass", "metal", "paper", "plastic", "trash"], "temperature": 0.9778144770422631, "size": 224, "mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]}
+{"classes": ["cardboard", "glass", "metal", "paper", "plastic", "trash"], "temperature": 0.9693086598681361, "size": 224, "mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]}

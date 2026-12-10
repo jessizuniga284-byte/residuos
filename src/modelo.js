@@ -5,7 +5,7 @@ import wasmUrl from "onnxruntime-web/ort-wasm-simd-threaded.wasm?url";
 ort.env.wasm.wasmPaths = { wasm: wasmUrl };
 ort.env.wasm.numThreads = 1;
 
-const VERSION = "2"; // súbelo cuando cambies el modelo, para que el navegador no use el viejo
+const VERSION = "3"; // súbelo cuando cambies el modelo, para que el navegador no use el viejo
 let promesa = null;
 
 async function bajar(nombre) {
