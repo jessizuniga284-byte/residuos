@@ -1,10 +1,14 @@
 # Clasificador de Residuos (React, web)
 
-App web que corre el MLP **dentro del navegador** (PC y celular). No necesita servidor Python.
+App web que corre el modelo **dentro del navegador** (PC y celular). No necesita servidor Python.
 
-## 1. Exportar el modelo desde Colab
-Pega `exportar_modelo_colab.py` en una celda nueva de tu notebook y ejecútala.
-Se descargan `modelo.bin` y `modelo.json`. Cópialos a la carpeta `public/` de este proyecto.
+## 1. Modelo
+MobileNetV2 en ONNX (`public/modelo.onnx` + `public/modelo.json`), ejecutado con `onnxruntime-web`.
+Es el modelo entrenado con TrashNet, con la capa de decisión reentrenada con TrashNet y RealWaste.
+Si reemplazas el modelo, sube `VERSION` en `src/modelo.js`.
+
+Datos: [TrashNet](https://github.com/garythung/trashnet) (MIT) y
+[RealWaste](https://github.com/sam-single/realwaste) (CC BY-NC-SA 4.0: uso no comercial y citando la fuente).
 
 ## 2. Probar en tu PC
 ```
